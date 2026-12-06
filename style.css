@@ -1342,3 +1342,11 @@ div[class]:hover+.volume_slider>div,
     border-style: solid;
     opacity: 1;
 }
+/* Force Story and Highlight position counters to the left */
+.IG_DWSTORY_POSITION,
+.IG_DWHISTORY_POSITION,
+*:not(:has(> section[class]))>.IG_DWSTORY_POSITION,
+*:not(:has(> section[class]))>.IG_DWHISTORY_POSITION {
+    left: -24px !important;
+    right: auto !important;
+}
