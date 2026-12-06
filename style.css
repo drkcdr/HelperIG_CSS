@@ -261,7 +261,7 @@
 .IG_DWSTORY_POSITION,
 .IG_DWHISTORY_POSITION {
     position: absolute;
-    right: -24px;
+    left: -24px;
     top: 47px;
     width: 28px;
     height: 28px;
